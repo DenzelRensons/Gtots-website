@@ -1,0 +1,291 @@
+/* Global Styles */
+:root {
+  --primary-gold: #d4af37;
+  --navy-blue: #000080;
+  --white: #ffffff;
+  --off-white: #f9f9f9;
+  --light-gray: #eaeaea;
+  --dark-gray: #555555;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  background-color: var(--off-white);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--navy-blue);
+}
+
+.gold-underline {
+  width: 80px;
+  height: 4px;
+  background: var(--primary-gold);
+  margin: 15px auto 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary-gold);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 2px solid var(--primary-gold);
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--primary-gold);
+}
+
+/* Header */
+.admissions-header {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../images/academics-hero.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.admissions-header h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.admissions-header p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.container h2 {
+  text-align: center;
+}
+
+/* Admissions Process */
+.process-section {
+  padding: 80px 0;
+  background-color: var(--white);
+}
+
+.process-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.process-step {
+  flex: 1;
+  min-width: 200px;
+  max-width: 250px;
+  text-align: center;
+  padding: 30px 20px;
+  background: var(--off-white);
+  border-radius: 10px;
+  border-top: 5px solid var(--primary-gold);
+}
+
+.step-number {
+  width: 50px;
+  height: 50px;
+  background: var(--primary-gold);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 auto 20px;
+}
+
+/* Requirements */
+.requirements-section {
+  padding: 80px 0;
+  background-color: var(--off-white);
+}
+
+.requirements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.requirement-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.requirement-card h3 {
+  color: var(--navy-blue);
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.requirement-card h3 i {
+  color: var(--primary-gold);
+}
+
+.requirement-card ul {
+  padding-left: 20px;
+}
+
+.requirement-card li {
+  margin-bottom: 8px;
+}
+
+/* Fee Inquiry Section */
+.fee-inquiry {
+  padding: 80px 0;
+  background-color: var(--white);
+  text-align: center;
+}
+
+.inquiry-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.inquiry-option {
+  flex: 1;
+  min-width: 250px;
+  padding: 30px;
+  background: var(--off-white);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.inquiry-option:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.inquiry-option i {
+  font-size: 2.5rem;
+  color: var(--primary-gold);
+  margin-bottom: 20px;
+}
+
+/* Application Form */
+.form-section {
+  padding: 80px 0;
+  background-color: var(--off-white);
+}
+
+.form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.submit-btn {
+  background: var(--navy-blue);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: var(--primary-gold);
+}
+
+.payment-checklist {
+  background: var(--off-white);
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .process-step {
+    min-width: 100%;
+  }
+
+  .inquiry-option {
+    min-width: 100%;
+  }
+}

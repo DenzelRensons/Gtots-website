@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academics - Golden Tots School</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/academics.css" />
+  </head>
+  <body>
+    <!-- Header (Same as index.html) -->
+    <header class="header">
+      <div class="logo-container">
+        <img src="images/logo.jpg" alt="Golden Tots School Logo" class="logo" />
+        <div>
+          <h1>GOLDEN TOTS SCHOOL</h1>
+          <p>Excellence is our Priority</p>
+        </div>
+      </div>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li class="dropdown">
+            <a href="academics.html"
+              >Academics <i class="fas fa-chevron-down"></i
+            ></a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html">Curriculum</a></li>
+              <li><a href="programs.html">Programs</a></li>
+              <li><a href="admissions.html">Admissions</a></li>
+            </ul>
+          </li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+          <div class="line1"></div>
+          <div class="line2"></div>
+          <div class="line3"></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Academics Hero Section -->
+    <section class="academics-hero">
+      <div class="academics-hero-content">
+        <h1>Academic Excellence</h1>
+        <p>Building strong foundations for lifelong learning</p>
+      </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section class="curriculum-section">
+      <div class="section-header">
+        <h2>Our Comprehensive Curriculum</h2>
+        <p class="subtitle">
+          Building Strong Foundations Through Progressive Learning
+        </p>
+        <div class="gold-underline"></div>
+      </div>
+
+      <div class="curriculum-container">
+        <div class="curriculum-tabs">
+          <button class="tab-btn active" data-tab="pre-primary">
+            <i class="fas fa-child"></i> Pre-Primary
+          </button>
+          <button class="tab-btn" data-tab="lower-primary">
+            <i class="fas fa-pencil-alt"></i> Lower Primary
+          </button>
+          <button class="tab-btn" data-tab="upper-primary">
+            <i class="fas fa-flask"></i> Upper Primary
+          </button>
+          <button class="tab-btn" data-tab="junior-school">
+            <i class="fas fa-atom"></i> Junior School
+          </button>
+        </div>
+
+        <!-- Pre-Primary Content -->
+        <div class="tab-content active" id="pre-primary">
+          <div class="grade-image">
+            <img
+              src="images/kids.jpg"
+              alt="Pre-primary students"
+              loading="lazy"
+            />
+          </div>
+          <div class="grade-content">
+            <h3>Pre-Primary (PP1 & PP2)</h3>
+            <p class="intro">
+              Our play-based early learning program focuses on holistic
+              development through engaging, age-appropriate activities that
+              build foundational skills.
+            </p>
+
+            <div class="core-subjects">
+              <h4>
+                <i class="fas fa-book-open gold-icon"></i> Core Learning Areas:
+              </h4>
+              <div class="subject-grid">
+                <div class="subject-card">
+                  <h5>Language Activities</h5>
+                  <ul>
+                    <li>Phonics and pre-reading skills</li>
+                    <li>Oral language development</li>
+                    <li>Storytelling and drama</li>
+                    <li>Emergent writing</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Mathematical Activities</h5>
+                  <ul>
+                    <li>Number recognition (1-100)</li>
+                    <li>Basic shapes and patterns</li>
+                    <li>Simple measurements</li>
+                    <li>Sorting and classification</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Environmental Activities</h5>
+                  <ul>
+                    <li>Nature exploration</li>
+                    <li>Community awareness</li>
+                    <li>Health and hygiene</li>
+                    <li>Safety education</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Religious Education</h5>
+                  <ul>
+                    <li>Moral values</li>
+                    <li>Religious stories</li>
+                    <li>Cultural awareness</li>
+                    <li>Celebration of diversity</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="enrichment">
+              <h4>
+                <i class="fas fa-star gold-icon"></i> Enrichment Programs:
+              </h4>
+              <div class="enrichment-grid">
+                <div class="enrichment-card">
+                  <i class="fas fa-music"></i>
+                  <h5>Music & Movement</h5>
+                  <p>Developing rhythm, coordination, and self-expression</p>
+                </div>
+                <div class="enrichment-card">
+                  <i class="fas fa-paint-brush"></i>
+                  <h5>Creative Arts</h5>
+                  <p>Exploring various art media and techniques</p>
+                </div>
+                <div class="enrichment-card">
+                  <i class="fas fa-running"></i>
+                  <h5>Physical Development</h5>
+                  <p>Gross and fine motor skills activities</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Primary Content -->
+        <div class="tab-content" id="lower-primary">
+          <div class="grade-image">
+            <img
+              src="images/lower-students.png"
+              alt="Lower primary students"
+              loading="lazy"
+            />
+          </div>
+          <div class="grade-content">
+            <h3>Lower Primary (Grades 1-3)</h3>
+            <p class="intro">
+              Building on foundational skills with a structured yet engaging
+              curriculum that develops core academic competencies and
+              independent learning habits.
+            </p>
+
+            <div class="core-subjects">
+              <h4>
+                <i class="fas fa-graduation-cap gold-icon"></i> Core Subjects:
+              </h4>
+              <div class="subject-grid">
+                <div class="subject-card">
+                  <h5>Mathematics</h5>
+                  <ul>
+                    <li>Number operations (+,-,×,÷)</li>
+                    <li>Measurement and time</li>
+                    <li>Basic geometry</li>
+                    <li>Data collection and graphs</li>
+                    <li>Problem-solving strategies</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>English Language</h5>
+                  <ul>
+                    <li>Reading fluency and comprehension</li>
+                    <li>Creative writing</li>
+                    <li>Grammar and punctuation</li>
+                    <li>Spelling and vocabulary</li>
+                    <li>Oral presentation skills</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Kiswahili</h5>
+                  <ul>
+                    <li>Basic communication</li>
+                    <li>Reading and writing</li>
+                    <li>Grammar fundamentals</li>
+                    <li>Cultural context</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Environmental Activities</h5>
+                  <ul>
+                    <li>Science exploration</li>
+                    <li>Social studies</li>
+                    <li>Health education</li>
+                    <li>Environmental care</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="special-programs">
+              <h4>
+                <i class="fas fa-lightbulb gold-icon"></i> Special Programs:
+              </h4>
+              <div class="program-grid">
+                <div class="program-card">
+                  <h5>Reading Buddies</h5>
+                  <p>Peer-assisted reading program to build fluency</p>
+                </div>
+                <div class="program-card">
+                  <h5>Math Olympiad</h5>
+                  <p>Problem-solving challenges and competitions</p>
+                </div>
+                <div class="program-card">
+                  <h5>Young Scientists</h5>
+                  <p>Hands-on science experiments and discovery</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upper Primary Content -->
+        <div class="tab-content" id="upper-primary">
+          <div class="grade-image">
+            <img
+              src="images/upper-students.png"
+              alt="Upper primary students"
+              loading="lazy"
+            />
+          </div>
+          <div class="grade-content">
+            <h3>Upper Primary (Grades 4-6)</h3>
+            <p class="intro">
+              A challenging curriculum that prepares students for secondary
+              education while developing critical thinking, research skills, and
+              personal responsibility.
+            </p>
+
+            <div class="core-subjects">
+              <h4><i class="fas fa-book gold-icon"></i> Core Subjects:</h4>
+              <div class="subject-grid">
+                <div class="subject-card">
+                  <h5>Mathematics</h5>
+                  <ul>
+                    <li>Advanced operations</li>
+                    <li>Fractions and decimals</li>
+                    <li>Basic algebra concepts</li>
+                    <li>Geometry and measurement</li>
+                    <li>Data analysis</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>English</h5>
+                  <ul>
+                    <li>Advanced comprehension</li>
+                    <li>Composition writing</li>
+                    <li>Literature studies</li>
+                    <li>Debate and public speaking</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Kiswahili</h5>
+                  <ul>
+                    <li>Advanced grammar</li>
+                    <li>Creative writing</li>
+                    <li>Oral literature</li>
+                    <li>Translation skills</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Science & Technology</h5>
+                  <ul>
+                    <li>Biology basics</li>
+                    <li>Chemistry basics</li>
+                    <li>Physics basics</li>
+                    <li>Computer applications</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Social Studies</h5>
+                  <ul>
+                    <li>History</li>
+                    <li>Geography</li>
+                    <li>Civics</li>
+                    <li>Current affairs</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>CRE/IRE/HRE</h5>
+                  <ul>
+                    <li>Religious education</li>
+                    <li>Moral values</li>
+                    <li>Ethical decision-making</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="electives">
+              <h4>
+                <i class="fas fa-clipboard-list gold-icon"></i> Elective
+                Options:
+              </h4>
+              <div class="elective-grid">
+                <div class="elective-card">
+                  <h5>Agriculture</h5>
+                  <ul>
+                    <li>Crop production</li>
+                    <li>Animal husbandry</li>
+                    <li>Agricultural technology</li>
+                  </ul>
+                </div>
+                <div class="elective-card">
+                  <h5>Creative Arts</h5>
+                  <ul>
+                    <li>Visual arts</li>
+                    <li>Performing arts</li>
+                    <li>Design and craft</li>
+                  </ul>
+                </div>
+                <div class="elective-card">
+                  <h5>Foreign Languages</h5>
+                  <ul>
+                    <li>French</li>
+                    <li>German</li>
+                    <li>Mandarin</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Junior School Content -->
+        <div class="tab-content" id="junior-school">
+          <div class="grade-image">
+            <img
+              src="images/Junior students.jpeg"
+              alt="Junior school students"
+              loading="lazy"
+            />
+          </div>
+          <div class="grade-content">
+            <h3>Junior School (Grades 7-9)</h3>
+            <p class="intro">
+              Our comprehensive bridge program combines academic rigor with
+              leadership development to prepare students for high school success
+              and beyond.
+            </p>
+
+            <div class="core-subjects">
+              <h4>
+                <i class="fas fa-university gold-icon"></i> Core Curriculum:
+              </h4>
+              <div class="subject-grid">
+                <div class="subject-card">
+                  <h5>Mathematics</h5>
+                  <ul>
+                    <li>Algebra fundamentals</li>
+                    <li>Geometry</li>
+                    <li>Statistics</li>
+                    <li>Financial literacy</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>English</h5>
+                  <ul>
+                    <li>Advanced literature</li>
+                    <li>Research writing</li>
+                    <li>Media literacy</li>
+                    <li>Drama and performance</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Integrated Science</h5>
+                  <ul>
+                    <li>Biology</li>
+                    <li>Chemistry</li>
+                    <li>Physics</li>
+                    <li>Environmental science</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Pre-Technical Studies</h5>
+                  <ul>
+                    <li>Technical drawing</li>
+                    <li>Material technology</li>
+                    <li>Energy and power</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Social Studies</h5>
+                  <ul>
+                    <li>World history</li>
+                    <li>Human geography</li>
+                    <li>Government systems</li>
+                    <li>Economic principles</li>
+                  </ul>
+                </div>
+                <div class="subject-card">
+                  <h5>Religious Education</h5>
+                  <ul>
+                    <li>Comparative religion</li>
+                    <li>Philosophy</li>
+                    <li>Ethics</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="preparation">
+              <h4>
+                <i class="fas fa-chalkboard-teacher gold-icon"></i> High School
+                Preparation:
+              </h4>
+              <div class="prep-grid">
+                <div class="prep-card">
+                  <h5>Academic Counseling</h5>
+                  <p>
+                    Individualized guidance for high school selection and career
+                    pathways
+                  </p>
+                </div>
+                <div class="prep-card">
+                  <h5>Study Skills</h5>
+                  <p>Advanced research methods and examination techniques</p>
+                </div>
+                <div class="prep-card">
+                  <h5>Leadership Program</h5>
+                  <p>Student council, peer mentoring, and community service</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Achievements -->
+    <section class="achievements-section alt-bg">
+      <div class="section-header">
+        <h2>Our Achievements</h2>
+        <div class="underline"></div>
+      </div>
+      <div class="achievements-container">
+        <div class="achievement-card">
+          <div class="achievement-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="achievement-content">
+            <div class="percentage">98%</div>
+            <div class="description">Average KCPE Pass Rate</div>
+          </div>
+        </div>
+        <!-- More achievement cards -->
+      </div>
+    </section>
+
+    <!-- Teaching Approach -->
+    <section class="approach-section">
+      <div class="section-header">
+        <h2>Our Teaching Approach</h2>
+        <div class="underline"></div>
+      </div>
+      <div class="approach-container">
+        <div class="approach-card">
+          <div class="approach-icon">
+            <i class="fas fa-child"></i>
+          </div>
+          <h3>Child-Centered</h3>
+          <p>
+            Tailored instruction to meet individual learning needs and styles
+          </p>
+        </div>
+        <!-- More approach cards -->
+      </div>
+    </section>
+
+    <!-- Footer (Same as index.html) -->
+    <footer class="footer">
+      <!-- Footer content from index.html -->
+      <div class="footer-container">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="images/logo.jpg" alt="Golden Tots School" />
+          </div>
+          <p>
+            Golden Tots School is a premier educational institution in Kakamega
+            County, committed to nurturing holistic individuals ready to face
+            challenges in life.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://web.facebook.com/profile.php?id=61550254855764"
+              target="_blank"
+              style="color: #1877f2; text-decoration: none"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://wa.me/254796684214"
+              target="_blank"
+              style="color: #25d366; text-decoration: none"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/goldentotsschools/"
+              target="_blank"
+              style="color: #c13584; text-decoration: none"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.tiktok.com/@goldentotsschool"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/results?search_query=golden+tots+schools"
+              target="_blank"
+              style="color: #ff0000; text-decoration: none"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-text">
+              P.O. Box 42-30205, Matunda, Kakamega County
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-text">0796 684214</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-text">
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=gtots2005@gmail.com"
+              >
+                gtots2005@gmail.com</a
+              >
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-text">Mon-Fri: 7:30 AM - 4:30 PM</div>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Golden Tots School. All Rights Reserved.
+      </div>
+    </footer>
+
+    <script>
+      // Curriculum Tabs Functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const tabButtons = document.querySelectorAll(".tab-btn");
+        const tabContents = document.querySelectorAll(".tab-content");
+
+        tabButtons.forEach((button) => {
+          button.addEventListener("click", () => {
+            // Remove active class from all buttons and contents
+            tabButtons.forEach((btn) => btn.classList.remove("active"));
+            tabContents.forEach((content) =>
+              content.classList.remove("active")
+            );
+
+            // Add active class to clicked button
+            button.classList.add("active");
+
+            // Show corresponding content
+            const tabId = button.getAttribute("data-tab");
+            document.getElementById(tabId).classList.add("active");
+          });
+        });
+      });
+    </script>
+
+    <script src="js/main.js"></script>
+    <script src="js/academics.js"></script>
+  </body>
+</html>

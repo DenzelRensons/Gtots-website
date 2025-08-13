@@ -1,0 +1,341 @@
+/* academics.css - Academics Page Styles */
+:root {
+  --section-padding: 80px 0;
+  --container-max-width: 1200px;
+  --container-padding: 0 20px;
+}
+
+/* Academics Hero */
+.academics-hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../images/academics-hero.jpeg");
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+  margin-top: 80px;
+}
+
+.academics-hero-content h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 20px;
+  animation: fadeInDown 1s ease;
+}
+
+.academics-hero-content p {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  animation: fadeInUp 1s ease 0.3s forwards;
+  opacity: 0;
+}
+
+/* Curriculum Section Styles */
+.curriculum-section {
+  padding: 5rem 0;
+  background-color: #f9f9f9;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.gold-underline {
+  width: 80px;
+  height: 4px;
+  background: #d4af37;
+  margin: 1rem auto;
+}
+
+.curriculum-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.curriculum-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.tab-btn {
+  padding: 0.8rem 1.5rem;
+  background: #fff;
+  border: 2px solid #d4af37;
+  border-radius: 30px;
+  color: #000080;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tab-btn:hover {
+  background: #d4af37;
+  color: white;
+}
+
+.tab-btn.active {
+  background: #000080;
+  color: white;
+  border-color: #000080;
+}
+
+.tab-content {
+  display: none;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.tab-content.active {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.grade-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.grade-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5;
+}
+
+.grade-content {
+  flex: 1;
+  min-width: 300px;
+  padding: 2rem;
+}
+
+.intro {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+/* Subject Grid Styles */
+.core-subjects h4 {
+  color: #000080;
+  margin: 2rem 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.gold-icon {
+  color: #d4af37;
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.subject-card {
+  background: #fff9e6;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #d4af37;
+}
+
+.subject-card h5 {
+  color: #000080;
+  margin-bottom: 0.8rem;
+}
+
+.subject-card ul {
+  padding-left: 1.2rem;
+}
+
+.subject-card li {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Enrichment Programs */
+.enrichment-grid,
+.program-grid,
+.elective-grid,
+.prep-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.enrichment-card,
+.program-card,
+.elective-card,
+.prep-card {
+  background: #f5f5f5;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-top: 3px solid #d4af37;
+}
+
+.enrichment-card i {
+  font-size: 1.5rem;
+  color: #000080;
+  margin-bottom: 0.8rem;
+}
+
+.enrichment-card h5,
+.program-card h5,
+.elective-card h5,
+.prep-card h5 {
+  color: #000080;
+  margin-bottom: 0.5rem;
+}
+
+.enrichment-card p,
+.program-card p,
+.prep-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .tab-content {
+    flex-direction: column;
+  }
+
+  .grade-image {
+    min-height: 250px;
+  }
+}
+/* Achievements Section */
+.achievements-section {
+  padding: var(--section-padding);
+}
+
+.achievements-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--container-padding);
+}
+
+.achievement-card {
+  background-color: var(--white);
+  padding: 30px;
+  border-radius: var(--border-radius);
+  text-align: center;
+  box-shadow: var(--box-shadow);
+  transition: transform 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-10px);
+}
+
+.achievement-icon {
+  font-size: 2.5rem;
+  color: var(--dark-gold);
+  margin-bottom: 20px;
+}
+
+.percentage {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--navy-blue);
+  line-height: 1;
+}
+
+.description {
+  color: var(--gray);
+  font-size: 1.1rem;
+}
+
+/* Approach Section */
+.approach-section {
+  padding: var(--section-padding);
+  background-color: var(--white);
+}
+
+.approach-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--container-padding);
+}
+
+.approach-card {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: var(--off-white);
+  border-radius: var(--border-radius);
+  transition: transform 0.3s ease;
+}
+
+.approach-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--box-shadow);
+}
+
+.approach-icon {
+  font-size: 2rem;
+  color: var(--dark-gold);
+  margin-bottom: 20px;
+}
+
+.approach-card h3 {
+  color: var(--navy-blue);
+  margin-bottom: 15px;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .tab-content.active {
+    grid-template-columns: 1fr;
+  }
+
+  .grade-image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .learning-areas ul {
+    columns: 1;
+  }
+
+  .curriculum-tabs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tab-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  :root {
+    --section-padding: 60px 0;
+  }
+
+  .academics-hero {
+    height: 50vh;
+  }
+}

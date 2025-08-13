@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Golden Tots School</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+  <body>
+    <!-- Header -->
+
+    <!-- Same header as index.html -->
+    <header class="header">
+      <div class="logo-container">
+        <img src="images/logo.jpg" alt="Golden Tots School Logo" class="logo" />
+        <div>
+          <h1>GOLDEN TOTS SCHOOL</h1>
+          <p>Excellence is our Priority</p>
+        </div>
+      </div>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li class="dropdown">
+            <a href="academics.html"
+              >Academics <i class="fas fa-chevron-down"></i
+            ></a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html">Curriculum</a></li>
+              <li><a href="programs.html">Programs</a></li>
+              <li><a href="admissions.html">Admissions</a></li>
+            </ul>
+          </li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+          <div class="line1"></div>
+          <div class="line2"></div>
+          <div class="line3"></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+      <div class="contact-hero-content">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you</p>
+      </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info-section">
+      <div class="container">
+        <div class="contact-info-grid">
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h3>Location</h3>
+            <p>
+              P.O. Box 42-30205, Matunda<br />Furfural ,Kakamega County, Kenya
+            </p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <h3>Phone</h3>
+            <p>+254 796 684214<br />+254 723 456789</p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h3>Email</h3>
+            <p>gtots2005@gmail.com<!--<br />admissions@goldentots.sc.ke--></p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h3>Hours</h3>
+            <p>
+              Monday - Friday: 7:30 AM - 4:30 PM<br />Saturday: 8:00 AM - 1:00
+              PM
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form and Map -->
+    <section class="contact-form-section alt-bg">
+      <div class="container">
+        <div class="form-map-grid">
+          <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="admissions">Admissions Inquiry</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+          </div>
+
+          <div class="map-container">
+            <div class="map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.4342635735275!2d35.13035597496486!3d0.7949910991972903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17819eae289e44a9%3A0x2d081d51f22efec4!2sGolden%20Tots%20School!5e0!3m2!1sen!2ske!4v1748267564823!5m2!1sen!2ske"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="social-links">
+              <h3>Connect With Us</h3>
+              <div class="social-icons">
+                <a
+                  href="https://web.facebook.com/profile.php?id=61550254855764"
+                  target="_blank"
+                  style="color: #1877f2; text-decoration: none"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a
+                  href="https://wa.me/254796684214"
+                  target="_blank"
+                  style="color: #25d366; text-decoration: none"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/goldentotsschools/"
+                  target="_blank"
+                  style="color: #c13584; text-decoration: none"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://www.tiktok.com/@goldentotsschool"
+                  ><i class="fab fa-tiktok"></i
+                ></a>
+                <a
+                  href="https://www.youtube.com/results?search_query=golden+tots+schools"
+                  target="_blank"
+                  style="color: #ff0000; text-decoration: none"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+        <div class="underline"></div>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question">
+            What are the school fees?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Our fee structure varies by grade level and includes tuition,
+              meals, and extracurricular activities. Please contact our
+              admissions office for a detailed fee structure tailored to your
+              child's grade level.
+            </p>
+          </div>
+        </div>
+        <!-- More FAQ items -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <!-- Same footer as index.html -->
+      <div class="footer-container">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="images/logo.jpg" alt="Golden Tots School" />
+          </div>
+          <p>
+            Golden Tots School is a premier educational institution in Kakamega
+            County, committed to nurturing holistic individuals ready to face
+            challenges in life.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://web.facebook.com/profile.php?id=61550254855764"
+              target="_blank"
+              style="color: #1877f2; text-decoration: none"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://wa.me/254796684214"
+              target="_blank"
+              style="color: #25d366; text-decoration: none"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/goldentotsschools/"
+              target="_blank"
+              style="color: #c13584; text-decoration: none"
+              ><i class="fab fa-instagram"></i
+            ></a>
+
+            <a href="https://www.tiktok.com/@goldentotsschool"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+
+            <a
+              href="https://www.youtube.com/results?search_query=golden+tots+schools"
+              target="_blank"
+              style="color: #ff0000; text-decoration: none"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-text">
+              P.O. Box 42-30205, Matunda, Kakamega County
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-text">0796 684214</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-text">
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=gtots2005@gmail.com"
+              >
+                gtots2005@gmail.com</a
+              >
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-text">Mon-Fri: 7:30 AM - 4:30 PM</div>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Golden Tots School. All Rights Reserved.
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>
